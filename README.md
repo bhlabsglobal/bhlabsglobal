@@ -1,30 +1,32 @@
-### Blaz Dakic · Shopify developer · BH Labs Global
+## Blaz Dakic · Shopify developer · BH Labs Global
 
-I design and build Shopify stores end to end for DTC brands, from the first layout to launch.  
-For agencies I work white-label: your design, built as clean sections your clients can edit themselves.
+White-label Shopify development for agencies: your design, built as clean Online Store 2.0 sections your clients can edit themselves. I also build stores directly for DTC brands.
 
-**What I do**
-- Store design: layout, product pages, mobile first
-- Shopify theme development: Online Store 2.0, Liquid, sections and blocks
-- WooCommerce → Shopify migrations: products, customers, orders, 301 redirects
-- Store speed: Core Web Vitals, fewer apps, lighter themes
+### For agencies
 
-**How I write code**
-- Simple and readable: Liquid first, a little vanilla JS, no build step
+- Your brand only, NDA before the brief, and I never contact your clients
+- I work inside your tools (Slack, ClickUp, Jira, GitHub) with collaborator access
+- Theme builds and custom Liquid sections from your Figma, WooCommerce to Shopify migrations, speed fixes, overflow tasks
+- Not sure yet? Start with one pilot task from your backlog: [how it works](https://bhlabsglobal.com/agencies/)
+
+### How I write code
+
+- Simple and readable: Liquid first, a little vanilla JS, no build step in my own code. In your project I follow your stack and conventions.
 - Native Shopify features first, apps second, custom code last
-- Keyboard and screen reader friendly, no impact on page speed
+- Native HTML, keyboard tested, no layout shift, and honest notes on what is and isn't tested (see the repo below)
 
-**Recent builds:** [Umoku Kitchen](https://umokukitchen.com) · [Mindimals](https://mindimals.com)
+### Public repo
 
-**About this profile**
+Client work is private (the code belongs to the client), so most of my activity is in private repositories. The public repo is a standalone example you can drop into any Online Store 2.0 theme:
 
-Client work is private (the code belongs to the client), so most of my activity is in private repositories.
-The public repos here are small, standalone examples you can drop into any Online Store 2.0 theme.
+- [shopify-sections](https://github.com/bhlabsglobal/shopify-sections): FAQ and product cards with quick add, for Horizon and Dawn. Each section has a Figma design and a demo store (password in the repo README), and Theme Check runs on every push.
 
-**Public repos**
-- [shopify-sections](https://github.com/bhlabsglobal/shopify-sections) – drop-in Online Store 2.0 sections for Horizon and Dawn, each with its Figma design and a live demo store
+### Recent builds
 
-**Contact**
+[Umoku Kitchen](https://umokukitchen.com) (store built from zero, custom sections, US and UK markets) · [Mindimals](https://mindimals.com) (store built from zero, bundle offers, digital delivery)
 
-[bhlabsglobal.com](https://bhlabsglobal.com) · [LinkedIn](https://www.linkedin.com/in/blaz-dakic) · [Book a 20-min call](https://calendly.com/blaz-bhlabsglobal/intro)  
-EU-based (CET) · Shopify Partner
+### Contact
+
+[blaz@bhlabsglobal.com](mailto:blaz@bhlabsglobal.com) · [bhlabsglobal.com](https://bhlabsglobal.com) · [LinkedIn](https://www.linkedin.com/in/blaz-dakic) · [Book a 20-min call](https://calendly.com/blaz-bhlabsglobal/intro)
+
+EU-based (CET), replies within one working day · Shopify Partner
