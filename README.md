@@ -20,7 +20,8 @@ White-label Shopify development for agencies: your design, built as clean Online
 Client work is private (the code belongs to the client), so most of my activity is in private repositories. The public repos are standalone examples you can use in your own projects:
 
 - [shopify-sections](https://github.com/bhlabsglobal/shopify-sections): FAQ, product cards with quick add, and a comparison table from product metafields, for Horizon and Dawn. Each section has a Figma design and a demo store (password in the repo README), and Theme Check runs on every push.
-- [store-speed-check](https://github.com/bhlabsglobal/store-speed-check): a mobile speed test for Shopify stores. It runs Lighthouse several times and explains the median run in plain language, with fixes that apply to Shopify themes and a split between theme and platform costs. Node, no dependencies.
+- [store-speed-check](https://github.com/bhlabsglobal/store-speed-check): a mobile speed test for Shopify stores. It runs Lighthouse several times and explains the median run in plain language, with fixes that apply to Shopify themes and a breakdown of where the page weight comes from (theme, apps, Shopify's own scripts). Node, no dependencies.
+- [woo-to-shopify-redirects](https://github.com/bhlabsglobal/woo-to-shopify-redirects): for WooCommerce to Shopify migrations. It turns the old store's URLs into a Shopify redirect import file and lists every uncertain match for review instead of guessing. Shopify's redirect behaviour is tested on a development store and documented. Node, no dependencies.
 
 ### Recent builds
 
